@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Articles by Anshika Kush — Thoughts on People, Work & Growth</title>
+<meta name="description" content="Read LinkedIn articles by Anshika Kush — IT Recruiter & TA Analyst — on professional growth, leadership, and the human side of work." />
+<meta name="author" content="Anshika Kush" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Articles by Anshika Kush — Thoughts on People, Work & Growth" />
+<meta property="og:description" content="Insightful LinkedIn articles by Anshika Kush on professional life, confidence, and human values." />
+<meta property="og:url" content="https://anshikasharma125.github.io/PORTFOLIO/articles.html" />
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --bg:#0b0b0f;--card:#13131a;--card2:#1a1a26;
+  --border:rgba(255,255,255,0.07);
+  --a1:#ff5c5c;--a2:#ffd166;--a3:#06d6a0;--a4:#4cc9f0;--a5:#c77dff;
+  --text:#f0eeff;--muted:#888899;--r:18px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;font-size:16px;line-height:1.7;overflow-x:hidden}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:999;background:rgba(11,11,15,.9);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:64px}
+.nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:20px;color:var(--text);text-decoration:none}
+.nav-logo span{color:var(--a1)}
+.nav-links{display:flex;gap:4px}
+.nav-links a{font-size:13px;font-weight:500;color:var(--muted);text-decoration:none;padding:6px 13px;border-radius:20px;transition:all .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--text);background:var(--card2)}
+.menu-toggle{display:none;flex-direction:column;justify-content:space-between;width:24px;height:18px;background:transparent;border:none;cursor:pointer;z-index:1001;padding:0}
+.menu-toggle .bar{width:100%;height:2px;background-color:var(--text);border-radius:2px;transition:all 0.3s ease-in-out}
+
+/* ── PAGE HEADER ── */
+.page-hero{padding:130px 40px 60px;text-align:center;position:relative;overflow:hidden}
+.page-hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 0%,rgba(199,125,255,.12) 0%,transparent 65%),radial-gradient(ellipse 50% 40% at 20% 80%,rgba(76,201,240,.08) 0%,transparent 60%)}
+.page-hero-inner{position:relative;z-index:1;max-width:760px;margin:0 auto}
+.page-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(199,125,255,.12);border:1px solid rgba(199,125,255,.3);color:var(--a5);font-size:12px;font-weight:600;letter-spacing:.1em;padding:7px 20px;border-radius:30px;margin-bottom:24px;text-transform:uppercase}
+.page-hero h1{font-family:'Syne',sans-serif;font-size:clamp(36px,6vw,64px);font-weight:800;line-height:1.1;letter-spacing:-2px;margin-bottom:18px}
+.page-hero h1 em{font-style:normal;color:var(--a5)}
+.page-hero p{color:var(--muted);font-size:15px;max-width:580px;margin:0 auto;line-height:1.8}
+
+.divider{border:none;border-top:1px solid var(--border);margin:0 40px}
+
+/* ── ARTICLES GRID ── */
+.articles-section{max-width:1100px;margin:0 auto;padding:72px 40px}
+.articles-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:28px}
+
+/* ── ARTICLE CARD ── */
+.art-card{background:var(--card);border:1px solid var(--border);border-radius:22px;overflow:hidden;text-decoration:none;color:var(--text);display:flex;flex-direction:column;transition:all .3s ease;position:relative}
+.art-card:hover{transform:translateY(-6px);border-color:rgba(199,125,255,.4);box-shadow:0 20px 60px rgba(199,125,255,.1)}
+.art-card:hover .art-img img{transform:scale(1.06)}
+
+.art-img{width:100%;height:210px;overflow:hidden;position:relative;background:var(--card2)}
+.art-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;display:block}
+.art-img-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 40%,rgba(11,11,15,.8) 100%)}
+
+.art-badge{position:absolute;top:16px;left:16px;background:rgba(11,11,15,.7);border:1px solid rgba(199,125,255,.4);color:var(--a5);font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 12px;border-radius:20px;backdrop-filter:blur(8px)}
+
+.art-body{padding:24px 26px;flex:1;display:flex;flex-direction:column;gap:12px}
+.art-tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:4px 12px;border-radius:20px;width:fit-content}
+.art-title{font-family:'Syne',sans-serif;font-size:19px;font-weight:800;line-height:1.3;color:var(--text)}
+.art-excerpt{color:var(--muted);font-size:13.5px;line-height:1.75;flex:1}
+.art-footer{display:flex;align-items:center;justify-content:space-between;margin-top:4px;padding-top:16px;border-top:1px solid var(--border)}
+.art-author{display:flex;align-items:center;gap:9px}
+.art-avatar{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--a1),var(--a5));display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-size:13px;font-weight:800;color:#fff;flex-shrink:0}
+.art-meta{font-size:12px;color:var(--muted)}
+.art-meta strong{color:var(--text);font-size:13px;display:block;line-height:1.3}
+.art-read-btn{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--a5);background:rgba(199,125,255,.1);border:1px solid rgba(199,125,255,.25);padding:7px 14px;border-radius:20px;transition:all .2s;white-space:nowrap}
+.art-card:hover .art-read-btn{background:rgba(199,125,255,.2);box-shadow:0 0 16px rgba(199,125,255,.2)}
+
+/* Colour themes per card */
+.art-card.c1:hover{border-color:rgba(255,92,92,.4);box-shadow:0 20px 60px rgba(255,92,92,.08)}
+.art-card.c1 .art-tag{background:rgba(255,92,92,.12);color:var(--a1);border:1px solid rgba(255,92,92,.25)}
+.art-card.c1 .art-badge{border-color:rgba(255,92,92,.4);color:var(--a1)}
+.art-card.c1 .art-read-btn{color:var(--a1);background:rgba(255,92,92,.1);border-color:rgba(255,92,92,.25)}
+.art-card.c1:hover .art-read-btn{background:rgba(255,92,92,.2);box-shadow:0 0 16px rgba(255,92,92,.2)}
+
+.art-card.c2:hover{border-color:rgba(76,201,240,.4);box-shadow:0 20px 60px rgba(76,201,240,.08)}
+.art-card.c2 .art-tag{background:rgba(76,201,240,.12);color:var(--a4);border:1px solid rgba(76,201,240,.25)}
+.art-card.c2 .art-badge{border-color:rgba(76,201,240,.4);color:var(--a4)}
+.art-card.c2 .art-read-btn{color:var(--a4);background:rgba(76,201,240,.1);border-color:rgba(76,201,240,.25)}
+.art-card.c2:hover .art-read-btn{background:rgba(76,201,240,.2);box-shadow:0 0 16px rgba(76,201,240,.2)}
+
+.art-card.c3:hover{border-color:rgba(255,209,102,.4);box-shadow:0 20px 60px rgba(255,209,102,.08)}
+.art-card.c3 .art-tag{background:rgba(255,209,102,.12);color:var(--a2);border:1px solid rgba(255,209,102,.25)}
+.art-card.c3 .art-badge{border-color:rgba(255,209,102,.4);color:var(--a2)}
+.art-card.c3 .art-read-btn{color:var(--a2);background:rgba(255,209,102,.1);border-color:rgba(255,209,102,.25)}
+.art-card.c3:hover .art-read-btn{background:rgba(255,209,102,.2);box-shadow:0 0 16px rgba(255,209,102,.2)}
+
+/* ── CTA STRIP ── */
+.cta-strip{max-width:1100px;margin:0 auto;padding:0 40px 80px}
+.cta-inner{background:var(--card);border:1px solid var(--border);border-radius:22px;padding:44px;text-align:center}
+.cta-inner h3{font-family:'Syne',sans-serif;font-size:26px;font-weight:800;margin-bottom:10px}
+.cta-inner p{color:var(--muted);font-size:14px;margin-bottom:28px;max-width:500px;margin-left:auto;margin-right:auto}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-p{background:var(--a1);color:#fff;font-family:'DM Sans',sans-serif;font-weight:600;padding:13px 30px;border-radius:50px;text-decoration:none;font-size:14px;transition:transform .2s,box-shadow .2s;box-shadow:0 0 24px rgba(255,92,92,.3)}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 0 44px rgba(255,92,92,.5)}
+.btn-g{border:1px solid var(--border);color:var(--text);background:var(--card2);font-family:'DM Sans',sans-serif;font-weight:500;padding:13px 30px;border-radius:50px;text-decoration:none;font-size:14px;transition:all .2s}
+.btn-g:hover{border-color:rgba(255,255,255,.2)}
+
+footer{text-align:center;padding:36px;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
+footer span{color:var(--a1)}
+
+.fade-up{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+
+/* Back to Top */
+.back-to-top{position:fixed;bottom:30px;right:30px;width:46px;height:46px;border-radius:50%;background:rgba(199,125,255,.15);border:1px solid rgba(199,125,255,.35);color:var(--a5);font-size:20px;font-weight:bold;cursor:pointer;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:all .3s ease;z-index:998;backdrop-filter:blur(10px)}
+.back-to-top.show{opacity:1;visibility:visible}
+.back-to-top:hover{background:var(--a5);color:#fff;transform:translateY(-3px);box-shadow:0 0 20px rgba(199,125,255,.4)}
+
+@media(max-width:700px){
+  nav{padding:0 18px}
+  .menu-toggle{display:flex}
+  .nav-links{display:flex;flex-direction:column;position:fixed;top:0;right:-100%;width:280px;height:100vh;background:rgba(11,11,15,.96);backdrop-filter:blur(25px);border-left:1px solid var(--border);padding:100px 30px;gap:20px;transition:right 0.4s cubic-bezier(0.77,.2,.05,1.0);z-index:1000}
+  .nav-links.active{right:0}
+  .nav-links a{font-size:18px;width:100%;padding:12px 20px;border-radius:10px}
+  .menu-toggle.active .bar:nth-child(1){transform:translateY(8px) rotate(45deg)}
+  .menu-toggle.active .bar:nth-child(2){opacity:0}
+  .menu-toggle.active .bar:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+  .page-hero{padding:110px 20px 50px}
+  .articles-section,.cta-strip{padding-left:18px;padding-right:18px}
+  .divider{margin:0 18px}
+  .cta-inner{padding:28px 20px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">Anshika<span>Kush</span></a>
+  <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation">
+    <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </button>
+  <div class="nav-links">
+    <a href="index.html#about">About</a>
+    <a href="index.html#experience">Experience</a>
+    <a href="index.html#skills">Skills</a>
+    <a href="index.html#education">Education</a>
+    <a href="index.html#certifications">Certs</a>
+    <a href="index.html#projects">Projects</a>
+    <a href="articles.html" class="active">Articles</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-inner fade-up">
+    <div class="page-badge"><span aria-hidden="true">&#128221;</span> LinkedIn Articles</div>
+    <h1>Thoughts on <em>People,</em><br>Work &amp; Growth</h1>
+    <p>A collection of my reflections on professional life, leadership, confidence, and the human values that make us better at what we do.</p>
+  </div>
+</div>
+
+<hr class="divider"/>
+
+<!-- ARTICLES GRID -->
+<section class="articles-section">
+  <div class="articles-grid">
+
+    <!-- Article 1 -->
+    <a class="art-card c1 fade-up"
+       href="https://www.linkedin.com/pulse/balance-sheet-love-why-we-can-never-repay-our-parents-anshika-kush-ygbyc/"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Read: The Balance Sheet of Love on LinkedIn">
+      <div class="art-img">
+        <img src="assets/article_balance_sheet.png" alt="A family sitting together reading a book, representing parental love" loading="lazy"/>
+        <div class="art-img-overlay"></div>
+        <div class="art-badge">&#128279; LinkedIn Article</div>
+      </div>
+      <div class="art-body">
+        <span class="art-tag">&#10084;&#65039; Family &amp; Values</span>
+        <div class="art-title">The Balance Sheet of Love: Why We Can Never Repay Our Parents</div>
+        <p class="art-excerpt">In accounting, a balance sheet always balances. Assets equal liabilities. Every credit has a debit. Every transaction is recorded. But there is one balance sheet in life that will never balance no matter how hard we try — the one we share with our parents.</p>
+        <div class="art-footer">
+          <div class="art-author">
+            <div class="art-avatar">AK</div>
+            <div class="art-meta">
+              <strong>Anshika Kush</strong>
+              IT Recruiter &amp; TA Analyst
+            </div>
+          </div>
+          <span class="art-read-btn">Read &#8594;</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- Article 2 -->
+    <a class="art-card c2 fade-up"
+       href="https://www.linkedin.com/pulse/leaving-grace-true-earning-beyond-salary-anshika-kush-y9nrc/"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Read: Leaving with Grace on LinkedIn">
+      <div class="art-img">
+        <img src="assets/article_leaving_grace.png" alt="Professional woman connected to a network of people" loading="lazy"/>
+        <div class="art-img-overlay"></div>
+        <div class="art-badge">&#128279; LinkedIn Article</div>
+      </div>
+      <div class="art-body">
+        <span class="art-tag">&#128188; Career &amp; Professionalism</span>
+        <div class="art-title">Leaving with Grace: The True Earning Beyond Salary</div>
+        <p class="art-excerpt">In every professional journey, we often measure our success through promotions, increments, and achievements. But over time, I've come to realise that the most valuable thing you carry when you leave a job isn't your experience letter — it's your reputation.</p>
+        <div class="art-footer">
+          <div class="art-author">
+            <div class="art-avatar">AK</div>
+            <div class="art-meta">
+              <strong>Anshika Kush</strong>
+              IT Recruiter &amp; TA Analyst
+            </div>
+          </div>
+          <span class="art-read-btn">Read &#8594;</span>
+        </div>
+      </div>
+    </a>
+
+    <!-- Article 3 -->
+    <a class="art-card c3 fade-up"
+       href="https://www.linkedin.com/pulse/confidence-clarity-real-mark-strength-anshika-kush-bvqzc/"
+       target="_blank" rel="noopener noreferrer"
+       aria-label="Read: Confidence with Clarity on LinkedIn">
+      <div class="art-img">
+        <img src="assets/article_confidence_clarity.png" alt="Silhouette of a woman standing against a sunset, representing confidence and clarity" loading="lazy"/>
+        <div class="art-img-overlay"></div>
+        <div class="art-badge">&#128279; LinkedIn Article</div>
+      </div>
+      <div class="art-body">
+        <span class="art-tag">&#9728;&#65039; Mindset &amp; Growth</span>
+        <div class="art-title">Confidence with Clarity: The Real Mark of Strength</div>
+        <p class="art-excerpt">In today's world, confidence is often misunderstood. We see it as being outspoken, always having the last word, or proving a point in every situation. But true confidence isn't about volume — it's about clarity. It is knowing your worth without needing to announce it.</p>
+        <div class="art-footer">
+          <div class="art-author">
+            <div class="art-avatar">AK</div>
+            <div class="art-meta">
+              <strong>Anshika Kush</strong>
+              IT Recruiter &amp; TA Analyst
+            </div>
+          </div>
+          <span class="art-read-btn">Read &#8594;</span>
+        </div>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<hr class="divider"/>
+
+<!-- CTA STRIP -->
+<div class="cta-strip">
+  <div class="cta-inner fade-up">
+    <h3>Like what you read? <span style="color:var(--a5)">Let's Connect!</span></h3>
+    <p>Follow me on LinkedIn for more articles on talent acquisition, AI in HR, and professional growth — or reach out directly.</p>
+    <div class="cta-btns">
+      <a href="https://linkedin.com/in/anshika-kush-b8b0b3215" target="_blank" class="btn-p">&#128279; Follow on LinkedIn</a>
+      <a href="index.html#contact" class="btn-g">&#9993; Get in Touch</a>
+    </div>
+  </div>
+</div>
+
+<button id="back-to-top" class="back-to-top" aria-label="Back to Top">&#8593;</button>
+
+<footer>Portfolio of <span>Anshika Kush</span> &middot; IT Recruiter &amp; TA Analyst &middot; &copy; 2026 &middot; Deployed on GitHub Pages</footer>
+
+<script>
+  // Fade-up on scroll
+  const io = new IntersectionObserver(e=>{
+    e.forEach(x=>{ if(x.isIntersecting) x.target.classList.add('visible') })
+  },{threshold:0.1});
+  document.querySelectorAll('.fade-up').forEach(el=>io.observe(el));
+
+  // Mobile menu toggle
+  const menuToggle = document.getElementById('menu-toggle');
+  const navLinks   = document.querySelector('.nav-links');
+  menuToggle.addEventListener('click', ()=>{
+    menuToggle.classList.toggle('active');
+    navLinks.classList.toggle('active');
+  });
+  document.querySelectorAll('.nav-links a').forEach(link=>{
+    link.addEventListener('click', ()=>{
+      menuToggle.classList.remove('active');
+      navLinks.classList.remove('active');
+    });
+  });
+
+  // Back to top
+  const btt = document.getElementById('back-to-top');
+  window.addEventListener('scroll', ()=>{ btt.classList.toggle('show', window.scrollY > 400) });
+  btt.addEventListener('click', ()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>
