@@ -60,7 +60,7 @@ if ('IntersectionObserver' in window && !calm) {
 }
 
 // Hire-to-retire journey
-const steps = document.querySelectorAll('.steps button');
+const steps = document.querySelectorAll('.steps button[data-step]');
 const showStep = id => {
   steps.forEach(b => b.setAttribute('aria-pressed', b.dataset.step === id));
   document.querySelectorAll('.panel').forEach(p => { p.hidden = p.id !== id; });
@@ -94,6 +94,7 @@ const SKILLS = {
   'Spine HR': [[ZEE, 'Tracking joining formalities and pre-onboarding checks.']],
   'AI tools': [[HEX, 'Recruitment MIS reports and screening summaries.'], [AG, 'Report automation.'], [ZEE, 'AI-assisted templates; recognised for driving AI adoption.']],
   'Vendor management': [[AG, '10+ empanelled vendors with SLA compliance.']],
+  'Policy formulation': [[ZEE, 'Formulated the reimbursement policy, with Zonal Head and Cluster Head approval.']],
   'Reimbursement policy': [[ZEE, 'About 500 claims a month; policy and checklist cut errors by 80%.']],
   'Recruitment': [[HEX, 'IT recruitment.'], [ZEE, 'Hiring support for 50+ roles.'], [AAI, 'Data-driven sourcing and campus hiring.']]
 };
@@ -111,4 +112,15 @@ if (pick) {
     pick.appendChild(b);
   });
   open('Onboarding');
+}
+
+// Policy formulation stages
+const polButtons = document.querySelectorAll('.pol-steps button');
+const showPol = id => {
+  polButtons.forEach(b => b.setAttribute('aria-pressed', b.dataset.pol === id));
+  document.querySelectorAll('.pol-view').forEach(v => { v.hidden = v.id !== id; });
+};
+if (polButtons.length) {
+  polButtons.forEach(b => b.addEventListener('click', () => showPol(b.dataset.pol)));
+  showPol('p1');
 }

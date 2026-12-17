@@ -208,3 +208,9 @@ footer.wrap{padding-bottom:90px}
 @media print{.bot{display:none}}
 .bot-log p a{color:inherit}
 @media (max-width:360px){.top{gap:8px;padding:10px 12px}.top .bot-open{margin-right:0;padding:8px 10px}}
+.pol-steps{grid-template-columns:repeat(4,1fr);margin:14px 0}
+.pol-view{padding:16px;border-radius:12px;background:var(--soft)}
+@media (max-width:600px){.pol-steps{grid-template-columns:repeat(2,1fr)}}
+.sample-pol{margin-top:18px}
+.sample-pol details{border-top:1px solid var(--line);padding:10px 0}
+.sample-pol summary{cursor:pointer;font-weight:700}
