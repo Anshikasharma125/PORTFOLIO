@@ -147,7 +147,7 @@
 
 <section id="policy" class="wrap reveal">
   <h2>Policy formulation</h2>
-  <p class="hint">Hands-on work at Zee. Select a stage to follow the reimbursement policy from problem to result.</p>
+  <p class="hint">Hands-on work at Zee. Select a stage to follow each policy from problem to result.</p>
   <article class="card">
     <h3>Reimbursement policy</h3>
     <div class="steps pol-steps" role="group" aria-label="Stages of the reimbursement policy">
@@ -163,7 +163,16 @@
   </article>
   <article class="card sample-pol">
     <h3>Leave policy</h3>
-    <p>Formulated at Zee, with approval from the Zonal Head and the Cluster Head.</p>
+    <div class="steps pol-steps" role="group" aria-label="Stages of the leave policy">
+      <button aria-pressed="true" data-pol="l1"><i>1</i>Problem</button>
+      <button aria-pressed="false" data-pol="l2"><i>2</i>Policy</button>
+      <button aria-pressed="false" data-pol="l3"><i>3</i>Approval</button>
+      <button aria-pressed="false" data-pol="l4"><i>4</i>Result</button>
+    </div>
+    <div class="pol-view" id="l1"><h4>The problem</h4><p>Leave was taken without prior information, leave and attendance records did not match, and this led to payroll errors.</p></div>
+    <div class="pol-view" id="l2"><h4>What I did</h4><p>Formulated a leave policy covering leave types and entitlement, application and approval, carry forward, and loss of pay.</p></div>
+    <div class="pol-view" id="l3"><h4>Approval</h4><p>Took approval from the Zonal Head and the Cluster Head.</p></div>
+    <div class="pol-view" id="l4"><h4>Result</h4><p>Fewer uninformed absences, cleaner records and fewer payroll errors.</p></div>
   </article>
 </section>
 

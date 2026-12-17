@@ -114,13 +114,14 @@ if (pick) {
   open('Onboarding');
 }
 
-// Policy formulation stages
-const polButtons = document.querySelectorAll('.pol-steps button');
-const showPol = id => {
-  polButtons.forEach(b => b.setAttribute('aria-pressed', b.dataset.pol === id));
-  document.querySelectorAll('.pol-view').forEach(v => { v.hidden = v.id !== id; });
-};
-if (polButtons.length) {
-  polButtons.forEach(b => b.addEventListener('click', () => showPol(b.dataset.pol)));
-  showPol('p1');
-}
+// Policy formulation stages: each policy card switches on its own
+document.querySelectorAll('.pol-steps').forEach(group => {
+  const card = group.closest('article');
+  const buttons = group.querySelectorAll('button');
+  const show = id => {
+    buttons.forEach(b => b.setAttribute('aria-pressed', b.dataset.pol === id));
+    card.querySelectorAll('.pol-view').forEach(v => { v.hidden = v.id !== id; });
+  };
+  buttons.forEach(b => b.addEventListener('click', () => show(b.dataset.pol)));
+  show(buttons[0].dataset.pol);
+});
