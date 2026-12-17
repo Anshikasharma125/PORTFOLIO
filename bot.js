@@ -6,7 +6,7 @@
     { q: 'Skills', chip: false, keys: /\b(payroll|attendance|leave|compliance|posh|epf|esi|gratuity|grievance|engagement)\b/,
       a: 'Her skills include payroll input coordination, attendance and leave management, statutory compliance (POSH, EPF, ESI, Gratuity), policy communication, query and grievance handling, and employee engagement support.' },
     { q: 'Policy formulation', keys: /\b(polic(y|ies)|formulat\w*)\b/,
-      a: 'At Zee, she formulated the reimbursement policy and checklist-based claims process, led it hands-on after approval from the Zonal Head and Cluster Head, and brought monthly reimbursement cost from Rs 30–35 lakh to about Rs 25 lakh.' },
+      a: 'At Zee, she formulated the leave policy and the reimbursement policy with its checklist-based claims process, led it hands-on after approval from the Zonal Head and Cluster Head, and brought monthly reimbursement cost from Rs 30–35 lakh to about Rs 25 lakh.' },
     { q: 'Experience', keys: /\b(experience|years?|work(ed)? (at|history)|compan(y|ies)|roles?|background)\b/,
       a: 'Anshika has 4+ years of experience in HR: Hexaview Technologies (Jun–Sep 2026), AGITSS (Feb–May 2026), Liberium Global Resources for Zee Group (Oct 2023 – Feb 2026) and Aaideology (Jun 2022 – Jul 2023), preceded by a 3-month HR internship at Visudh Ajivam (2021).' },
     { q: 'HRMS tools', keys: /\b(hrms|hris|zoho|keka|spine|tools?|software|systems?|excel|power ?bi)\b/,
