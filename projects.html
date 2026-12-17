@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Anshika Kush</title>
+<meta name="description" content="Interactive HR dashboards on sample data: HR overview, attrition, reimbursement, time to hire and cost per hire.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="index.html">Anshika Kush</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="index.html#about">About</a>
+    <a href="index.html#journey">Hire to retire</a>
+    <a href="index.html#experience">Experience</a>
+    <a href="index.html#projects">Results</a>
+    <a href="projects.html" aria-current="page">Projects</a>
+    <a href="index.html#skills">Skills</a>
+    <a href="index.html#ai">AI efficiency</a>
+    <a href="articles.html">Articles</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main" class="wrap">
+  <h1>Projects: HR dashboards</h1>
+  <p class="sample"><strong>Sample data.</strong> Every number in these dashboards is made up for demonstration. No employer or employee data is used.</p>
+  <div class="tabs" role="group" aria-label="Choose a dashboard">
+    <button data-tab="overview" aria-pressed="true">HR overview</button>
+    <button data-tab="attrition" aria-pressed="false">Attrition</button>
+    <button data-tab="reimb" aria-pressed="false">Reimbursement</button>
+    <button data-tab="recruit" aria-pressed="false">Recruitment</button>
+  </div>
+  <noscript><p>Turn on JavaScript to use the dashboards.</p></noscript>
+
+  <section id="overview" class="dash">
+    <h2>HR overview, Jan – Nov 2026 <span class="tag">Sample data</span></h2>
+    <p class="lead">Web version of my Excel practice dashboard (150 dummy records).</p>
+    <div class="filters"><label>Department <select id="o-dept"></select></label></div>
+    <ul class="stats" id="o-kpis" aria-live="polite"></ul>
+    <div class="grid two">
+      <figure class="card"><figcaption>Joiners and leavers by month</figcaption><div id="o-line"></div><p class="insight" id="o-i1"></p></figure>
+      <figure class="card"><figcaption>Headcount by department</figcaption><div id="o-head"></div><p class="insight" id="o-i2"></p></figure>
+      <figure class="card"><figcaption>Offer to onboarding funnel</figcaption><div id="o-funnel"></div><p class="insight" id="o-i3"></p></figure>
+      <figure class="card"><figcaption>Why employees left</figcaption><div id="o-why"></div><p class="insight" id="o-i4"></p></figure>
+    </div>
+    <details class="how"><summary>How each metric is calculated</summary><dl>
+      <dt>Headcount</dt><dd>Employees with a joining date and no exit date.</dd>
+      <dt>Joiners / Leavers</dt><dd>Joining dates / exit dates that fall between January and November 2026.</dd>
+      <dt>Attrition %</dt><dd>Leavers ÷ average headcount × 100. Average = (opening + closing) ÷ 2; opening = closing − joiners + leavers. Not annualised.</dd>
+      <dt>Onboarding complete</dt><dd>Records with documents, day-1 access and orientation all done ÷ employees with status Joined.</dd>
+      <dt>BGV clear</dt><dd>Joined employees with a clear background check ÷ all joined.</dd>
+      <dt>Offer-to-join</dt><dd>Joined ÷ (joined + declined).</dd>
+      <dt>F&amp;F pending</dt><dd>Count of full and final settlements still marked Pending.</dd>
+    </dl></details>
+  </section>
+
+  <section id="attrition" class="dash">
+    <h2>Attrition <span class="tag">Sample data</span></h2>
+    <div class="filters">
+      <label>Department <select id="a-dept"></select></label>
+      <label>Exit type <select id="a-type"><option value="all">All exits</option><option>Voluntary</option><option>Involuntary</option></select></label>
+    </div>
+    <ul class="stats" id="a-kpis" aria-live="polite"></ul>
+    <div class="grid two">
+      <figure class="card"><figcaption>Exits by month</figcaption><div id="a-month"></div><p class="insight" id="a-i1"></p></figure>
+      <figure class="card"><figcaption>Exits by reason</figcaption><div id="a-why"></div><p class="insight" id="a-i2"></p></figure>
+      <figure class="card"><figcaption>Attrition % by department</figcaption><div id="a-bydept"></div><p class="insight" id="a-i3"></p></figure>
+      <figure class="card"><figcaption>Voluntary vs involuntary</figcaption><div id="a-split"></div><p class="insight" id="a-i4"></p></figure>
+    </div>
+    <details class="how"><summary>How each metric is calculated</summary><dl>
+      <dt>Attrition %</dt><dd>Exits in the period ÷ average headcount × 100.</dd>
+      <dt>Annualised attrition</dt><dd>Attrition % × 12 ÷ 11 months.</dd>
+      <dt>Voluntary share</dt><dd>Voluntary exits ÷ all exits × 100.</dd>
+    </dl></details>
+  </section>
+
+  <section id="reimb" class="dash">
+    <h2>Reimbursement claims <span class="tag">Sample data</span></h2>
+    <div class="outcome">
+      <h3>My actual project outcome (from my resume, not part of the sample charts)</h3>
+      <p>Policy and checklist-based process at Zee, about 500 claims a month: monthly reimbursement cost <b>Rs 35 lakh → Rs 30 lakh</b>, errors <b>80% fewer</b>, turnaround <b>24 → 15 days</b>.</p>
+    </div>
+    <div class="filters"><label>Month <select id="r-month"></select></label></div>
+    <ul class="stats" id="r-kpis" aria-live="polite"></ul>
+    <div class="grid two">
+      <figure class="card"><figcaption>Rejected claims by reason</figcaption><div id="r-why"></div><p class="insight" id="r-i1"></p></figure>
+      <figure class="card"><figcaption>Rejection rate by month (%)</figcaption><div id="r-rate"></div><p class="insight" id="r-i2"></p></figure>
+      <figure class="card"><figcaption>Average turnaround by month (days)</figcaption><div id="r-tat"></div><p class="insight" id="r-i3"></p></figure>
+    </div>
+    <details class="how"><summary>How each metric is calculated</summary><dl>
+      <dt>Rejection rate</dt><dd>Rejected claims ÷ claims received × 100.</dd>
+      <dt>Average turnaround</dt><dd>Total days from submission to payment ÷ claims paid. For several months it is weighted by claims paid.</dd>
+      <dt>Amount paid</dt><dd>Sum of approved claim amounts in the period.</dd>
+    </dl></details>
+  </section>
+
+  <section id="recruit" class="dash">
+    <h2>Recruitment: time to hire and cost per hire <span class="tag">Sample data</span></h2>
+    <div class="filters">
+      <label>Quarter <select id="h-q"></select></label>
+      <label>Source <select id="h-src"></select></label>
+    </div>
+    <ul class="stats" id="h-kpis" aria-live="polite"></ul>
+    <div class="grid two">
+      <figure class="card"><figcaption>Time to hire by source (days)</figcaption><div id="h-time"></div><p class="insight" id="h-i1"></p></figure>
+      <figure class="card"><figcaption>Cost per hire by source (Rs)</figcaption><div id="h-cost"></div><p class="insight" id="h-i2"></p></figure>
+    </div>
+    <details class="how"><summary>How each metric is calculated</summary><dl>
+      <dt>Time to hire</dt><dd>Days from the candidate entering the pipeline to accepting the offer, averaged over hires. (Time to fill is different: it starts when the job opening is approved.)</dd>
+      <dt>Cost per hire</dt><dd>(External costs such as portals, consultants and referral bonus + internal costs such as recruiter time) ÷ number of hires.</dd>
+    </dl></details>
+  </section>
+
+  <section id="calculator">
+    <h2>Try it: HR calculator</h2>
+    <p class="hint">Enter your own numbers. Nothing is saved or sent anywhere.</p>
+    <div class="grid two">
+      <form class="card calc" id="c-cost"><h3>Cost per hire</h3>
+        <label>External costs (Rs) <input name="ext" type="number" min="0" value="200000"></label>
+        <label>Internal costs (Rs) <input name="int" type="number" min="0" value="100000"></label>
+        <label>Number of hires <input name="hires" type="number" min="1" value="15"></label>
+        <output></output></form>
+      <form class="card calc" id="c-attr"><h3>Attrition %</h3>
+        <label>Headcount at start <input name="open" type="number" min="0" value="100"></label>
+        <label>Headcount at end <input name="close" type="number" min="0" value="120"></label>
+        <label>Leavers in the period <input name="left" type="number" min="0" value="11"></label>
+        <output></output></form>
+    </div>
+  </section>
+</main>
+<footer class="wrap">© 2026 Anshika Kush</footer>
+<script src="script.js"></script>
+<script src="bot.js"></script>
+<script src="data.js"></script>
+<script src="dash.js"></script>
+</body>
+</html>
